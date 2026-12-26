@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayush Kumar | Python and AI projects</title><meta name="description" content="Portfolio of Ayush Kumar, a computer science student in Delhi who built LearnMate AI.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,650&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--aub:#2e1437;--ice:#e6ebf0;--gold:#f2a900;--bg:var(--ice);--fg:var(--aub);--card:#fbfcfe;--line:#2e143733;--ring:#5b2a6e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1a0b21;--fg:#e6ebf0;--card:#2e1437;--line:#e6ebf033;--ring:#f2a900}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1a0b21;--fg:#e6ebf0;--card:#2e1437;--line:#e6ebf033;--ring:#f2a900}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.25rem/32px Fraunces,Georgia,serif}
+h1,h2,h3{font-weight:650;margin:0 0 16px}h1{font-size:3.272rem;line-height:56px}h2{font-size:2.022rem;line-height:40px}h3{font-size:1.25rem}
+@media(min-width:800px){h1{font-size:5.295rem;line-height:88px}h2{font-size:3.272rem;line-height:56px}h3{font-size:2.022rem;line-height:40px}}
+small{display:block;font-size:1.25rem;line-height:32px}p{margin:0 0 16px;max-width:60ch}a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-color:var(--gold);text-decoration-thickness:4px}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}:focus-visible{outline:4px solid var(--ring);outline-offset:4px}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:var(--bg);border-bottom:1px solid var(--line)}
+.tools{order:1;display:flex;gap:24px;align-items:center}
+#sw{width:56px;height:32px;border-radius:16px;border:0;background:var(--line);position:relative}#sw i{position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:12px;background:var(--fg);transition:left .24s}#sw[aria-checked=true] i{left:28px}
+main{max-width:1120px;margin:auto;padding:0 24px}section{padding:64px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;gap:32px;align-items:center}@media(min-width:800px){.hero{grid-template-columns:3fr 2fr;min-height:640px}}
+canvas{width:100%;height:320px;touch-action:pan-y;cursor:grab}
+.btn{display:inline-block;width:240px;height:48px;line-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--gold);color:#2e1437;font-weight:650;text-decoration:none;text-align:left;overflow:hidden;white-space:nowrap;position:relative;transition:width .3s,height .3s,transform .16s}
+.btn.busy{height:8px;color:transparent;background:var(--line)}.btn.busy:after{content:"";position:absolute;inset:0;background:var(--gold);transform-origin:left;animation:fill 1s linear forwards}@keyframes fill{from{transform:scaleX(0)}}
+.tabs{display:inline-flex;position:relative;margin-bottom:24px}.tabs button,.tabs a{position:relative;z-index:1;height:40px;line-height:40px;padding:0 12px;text-decoration:none;transition:color .2s}.tabs [aria-pressed=true],.tabs [aria-current=true]{color:var(--bg)}
+.pill{position:absolute;top:0;left:0;width:0;height:40px;background:var(--fg);border-radius:20px;transition:.28s}
+nav{flex-wrap:wrap;gap:8px}nav>b a{text-decoration:none}nav .tabs{order:3;width:100%;justify-content:space-between;margin:0;font-size:.983rem}@media(min-width:800px){nav .tabs{order:0;width:auto}}
+.hero h1{font-size:4.162rem;line-height:72px}.hero p{font-size:1.59rem;line-height:40px}#scene{height:400px}@media(min-width:800px){.hero h1{font-size:6.735rem;line-height:112px}#scene{height:560px}}@media(max-width:799px){html{scroll-padding-top:128px}}
+#cloud{position:relative;height:320px;margin-bottom:24px;background:var(--aub);color:#e6ebf0;border-radius:24px 4px;overflow:hidden}#cloud span{position:absolute;left:50%;top:50%;white-space:nowrap;font-weight:650}
+.split{display:grid;gap:24px;align-items:center}@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
+.grid{display:grid;gap:24px}@media(min-width:800px){.grid{grid-template-columns:3fr 2fr}.big{grid-row:span 2}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px 24px 4px 4px;padding:24px;transition:transform .32s}
+
+.stack{display:grid}.stack>*{grid-area:1/1;transition:opacity .5s;align-content:start}.sk{height:96px;background:var(--line);border-radius:4px;margin-bottom:16px;animation:pulse 1.2s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.4}}
+.row{display:grid;gap:8px;padding:16px 0;border-top:1px solid var(--line)}@media(min-width:800px){.row{grid-template-columns:1fr 2fr}}
+.search{display:flex;align-items:center;gap:8px;margin-bottom:16px}.search button{width:48px;height:48px}.search input{width:0;height:48px;padding:0;border:0;opacity:0;background:var(--card);border-radius:4px;transition:.3s}.search.open input{width:240px;padding:0 16px;opacity:1;border:1px solid var(--line)}
+form{max-width:560px;display:grid;gap:16px;justify-items:start}form input,textarea{width:100%;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:4px}
+#hold{position:relative;height:48px;padding:0 16px;border:1px solid var(--line);border-radius:4px;user-select:none;-webkit-user-select:none;overflow:hidden}#hold:before{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--fg);transform:scaleX(0);transform-origin:left;transition:transform .16s}#hold.on:before{transform:scaleX(1);transition:transform 1.2s linear}
+footer{max-width:1120px;margin:auto;padding:48px 24px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+h2,#contact,footer,.mid{text-align:center}.mid p,#contact p{margin-inline:auto}#tabs{display:flex;width:max-content;margin-inline:auto}.search{justify-content:center}form{margin-inline:auto;justify-items:center}.btn{text-align:center}
+.two{display:grid;gap:24px;margin-bottom:32px}@media(min-width:800px){.two,.three{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}}
+.quick{display:flex;gap:24px;margin-top:24px}@media(max-width:799px){.hero{text-align:center}.hero p{margin-inline:auto}.quick{justify-content:center}}
+.window{background:var(--aub);color:#e6ebf0;border-top:8px solid var(--gold);border-radius:24px 4px;padding:24px;margin:24px 0 48px}.three{display:grid;gap:16px}.window a{padding:16px;border:1px solid var(--gold);border-radius:8px;text-decoration:none;overflow-wrap:anywhere;font-size:.983rem}.window a b{display:block;color:var(--gold);font-size:1.59rem;line-height:40px}.window a:hover{background:#5b2a6e}.window a:focus-visible{outline-color:var(--gold)}
+form{width:100%}@media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr)}.big{grid-column:1/-1;grid-row:auto}}
+</style></head><body>
+<nav><b><a href="#top">Ayush Kumar</a></b><div class="tools"><button id="sw" role="switch" aria-checked="false" aria-label="Dark theme"><i></i></button></div><div class="tabs" id="links"><span class="pill"></span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main>
+<section class="hero" id="top"><div><h1>I build study tools with Python.</h1><p>Hi, I’m Ayush Kumar, a computer science student in Delhi. My main project answers exam questions from a student’s own notes.</p><a class="btn" id="mag" href="#projects">See my projects</a><p class="quick"><a href="mailto:kumarayush4471@gmail.com">Email</a><a href="https://github.com/Puransh2006">GitHub</a><a href="https://www.linkedin.com/in/ayush-kumar-0094b7264">LinkedIn</a></p></div><canvas id="scene" aria-label="Note pages circling a solid shape. Drag to turn."></canvas></section>
+<section id="projects"><h2>Projects</h2><div class="tabs" id="tabs"><span class="pill"></span><button aria-pressed="true" data-k="">All</button><button aria-pressed="false" data-k="ai">AI</button><button aria-pressed="false" data-k="web">Web and data</button></div>
+<div class="grid">
+<article class="card big" data-k="ai"><h3>LearnMate AI</h3><p>Upload notes, a syllabus and past papers. It answers with citations, ranks topics, sets quizzes and plans study days.</p><small>Python, Gemini API, RAG, FAISS, Gradio</small><p><a href="https://github.com/Puransh2006/learning-companion">Read the code</a></p></article>
+<article class="card" data-k="web"><h3>Cryptocurrency report</h3><p>Cleaned the data, then charted price trends, market capitalisation and coin comparisons.</p><small>Google Data Studio</small><p><a href="https://datastudio.google.com/reporting/a3f6a343-132c-4cb6-9dd5-126ab742c2f6/page/TGf9F">Open the report</a></p></article>
+<article class="card" data-k="web"><h3>Bookshop management</h3><p>Tracks stock, sales and customers, and produces reports.</p><small>Python, MySQL</small></article>
+<article class="card" data-k="web"><h3>Personal portfolio</h3><p>A responsive site showing my skills, projects and writing.</p><small>HTML, CSS, JavaScript</small></article>
+</div></section>
+<section><h2>On GitHub now</h2><div class="stack"><div id="skel" aria-hidden="true"><div class="sk"></div><div class="sk"></div></div><div id="repos" style="opacity:0" aria-live="polite"></div></div></section>
+<section id="experience"><h2>Experience and education</h2>
+<div class="row"><small>2024 to 2027</small><div><b>B.Sc. (Hons.) Computer Science</b><p>Bhaskaracharya College of Applied Sciences, University of Delhi. CGPA 8.11 up to second year.</p></div></div>
+<div class="row"><small>Feb 2025 to Feb 2026</small><div><b>Member, BCAS Unit, The Sankalp Organisation</b><p>Ran awareness, teaching, survey and donation drives with the team in a Delhi slum.</p></div></div>
+<div class="row"><small>Jul to Sep 2025</small><div><b>Operations intern, The Sankalp Organisation</b><p>Sent outreach emails and built an automation for invitations and follow-ups.</p></div></div></section>
+<section id="skills"><h2>Skills and where I used them</h2><div id="cloud" aria-label="Rotating wheel of my skills"></div><div class="search" id="sr"><button aria-label="Search skills" id="sb"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><input id="q" aria-label="Search skills" placeholder="Type a skill" tabindex="-1"></div><div id="list"></div></section>
+<section class="mid"><h2>Publications and creative works</h2><p>As Puransh</p>
+<h3>Online fiction</h3><div class="two"><div class="card"><a href="https://www.wattpad.com/story/361616340">“WINGS UNVEILED: A Symphony of Resilience and Dreams”</a></div><div class="card"><a href="https://www.wattpad.com/story/376223409">“THE FADING LAUGHTER: A Tale of Lost Happiness”</a></div></div>
+<h3>Poetry</h3><div class="two"><div class="card"><b>“Soul of Bharat: Vibrant Cultural Diversity”</b><small>Contributor to the book The Pages of Us</small></div><div class="card"><b>“My Wish…”</b><small>Contributor to the book Untold Until Now, Volume 4</small></div></div></section>
+<section id="contact"><h2>Contact me</h2><p>I’m in Delhi and looking for internships in AI, Python and data.</p><div class="window"><div class="three"><a href="mailto:kumarayush4471@gmail.com"><b>Email</b>kumarayush4471@gmail.com</a><a href="https://github.com/Puransh2006"><b>GitHub</b>Puransh2006</a><a href="https://www.linkedin.com/in/ayush-kumar-0094b7264"><b>LinkedIn</b>Ayush Kumar</a></div></div><div class="split"><form id="f"><input name="n" aria-label="Your name" placeholder="Your name" required><textarea name="m" rows="4" aria-label="Message" placeholder="Message" required></textarea><button class="btn" id="send">Open email draft</button><button type="button" id="hold">Hold to clear form</button><small id="st" role="status"></small></form><canvas id="globe" aria-label="A globe marking Delhi"></canvas></div></section>
+</main>
+<footer>Ayush Kumar, Delhi</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: reduce)').matches,dq=matchMedia('(prefers-color-scheme: dark)');
+const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+let paint=()=>{};
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':dq.matches;
+function theme(){$('#sw').setAttribute('aria-checked',isDark());paint()}
+if(store.get('theme'))root.dataset.theme=store.get('theme');theme();dq.addEventListener('change',theme);
+$('#sw').onclick=()=>{root.dataset.theme=isDark()?'light':'dark';store.set('theme',root.dataset.theme);if(!calm)$('#sw i').animate([{transform:'none'},{transform:'scale(1.3,.8)'},{transform:'none'}],240);theme()};
+function glider(box){const p=box.querySelector('.pill'),items=[...box.querySelectorAll('a,button')];let cur=items.find(x=>x.getAttribute('aria-pressed')==='true');const go=t=>{cur=t;items.forEach(x=>x.setAttribute(x.tagName==='A'?'aria-current':'aria-pressed',x===t));p.style.width=(t?t.offsetWidth:0)+'px';if(t)p.style.transform=`translateX(${t.offsetLeft}px)`};items.forEach(x=>x.addEventListener('click',()=>go(x)));go(cur);document.fonts.ready.then(()=>go(cur));addEventListener('resize',()=>go(cur));return go}
+glider($('#tabs'));const goNav=glider($('#links'));
+$$('#tabs button').forEach(b=>b.addEventListener('click',()=>$$('article[data-k]').forEach(c=>c.hidden=!!b.dataset.k&&c.dataset.k!==b.dataset.k)));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.id)goNav($(`#links a[href="#${e.target.id}"]`))}),{rootMargin:'-40% 0px -55% 0px'});$$('main>section').forEach(x=>spy.observe(x));
+
+if(!calm){let y=scrollY,t;addEventListener('scroll',()=>{const v=Math.max(-4,Math.min(4,(scrollY-y)/8));y=scrollY;$$('.card').forEach(c=>c.style.transform=`perspective(800px) rotateX(${v}deg)`);clearTimeout(t);t=setTimeout(()=>$$('.card').forEach(c=>c.style.transform=''),120)},{passive:true})}
+const mag=$('#mag');if(!calm&&matchMedia('(hover:hover)').matches){mag.onmousemove=e=>{const r=mag.getBoundingClientRect();mag.style.transform=`translate(${(e.clientX-r.left-r.width/2)/12}px,${(e.clientY-r.top-r.height/2)/4}px)`};mag.onmouseleave=()=>mag.style.transform=''}
+function show(nodes){const box=$('#repos');box.append(...nodes);box.style.opacity=1;$('#skel').style.opacity=0;setTimeout(()=>$('#skel').remove(),500)}
+const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n};
+fetch('https://api.github.com/users/Puransh2006/repos?sort=updated&per_page=4').then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{if(!list.length)throw 0;show(list.map(r=>{const row=el('div',''),a=el('a',r.name);row.className='row';a.href=r.html_url;row.append(a,el('small',(r.language?r.language+', ':'')+'updated '+new Date(r.pushed_at).toLocaleDateString('en-IN',{dateStyle:'medium'})));return row}))}).catch(()=>{const a=el('a','The list could not load. View my repositories on GitHub.');a.href='https://github.com/Puransh2006?tab=repositories';show([a])});
+const skills=[['Python','LearnMate AI, bookshop system'],['Gemini API','LearnMate AI'],['RAG and FAISS','LearnMate AI'],['Gradio','LearnMate AI'],['Tesseract OCR','LearnMate AI'],['MySQL','Bookshop system'],['HTML, CSS, JavaScript','Portfolio site'],['Excel and Power BI','Microsoft DigiSaksham training']];
+function find(v){const m=skills.filter(s=>s.join(' ').toLowerCase().includes(v.toLowerCase()));$('#list').replaceChildren(...(m.length?m:[['No match','Try another word.']]).map(s=>{const row=el('div','');row.className='row';row.append(el('b',s[0]),el('span',s[1]));return row}))}
+find('');const sr=$('#sr'),q=$('#q');function open(o){sr.classList.toggle('open',o);q.tabIndex=o?0:-1;if(o)q.focus();else{q.value='';find('')}}
+$('#sb').onclick=()=>open(!sr.classList.contains('open'));q.oninput=()=>find(q.value);q.onkeydown=e=>{if(e.key==='Escape'){open(false);$('#sb').focus()}};
+const f=$('#f'),send=$('#send'),st=$('#st'),hold=$('#hold');
+f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);send.classList.add('busy');send.disabled=true;st.textContent='Preparing your draft';setTimeout(()=>{location.href='mailto:kumarayush4471@gmail.com?subject='+encodeURIComponent('Hello from '+d.get('n'))+'&body='+encodeURIComponent(d.get('m'));send.classList.remove('busy');send.disabled=false;st.textContent='Check your email app to send it.'},1000)};
+let timer;const start=()=>{clearTimeout(timer);hold.classList.add('on');timer=setTimeout(()=>{f.reset();hold.classList.remove('on');st.textContent='Form cleared.'},1200)},stop=()=>{clearTimeout(timer);hold.classList.remove('on')};
+hold.onpointerdown=start;hold.onpointerup=hold.onpointerleave=hold.onpointercancel=hold.onblur=stop;hold.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();start()}};hold.onkeyup=stop;hold.oncontextmenu=e=>e.preventDefault();
+const cloud=$('#cloud'),tags=['Python','C++','JavaScript','HTML','CSS','MySQL','Gemini API','RAG','FAISS','Gradio','Power BI','Excel','OCR','Colab'].map((t,i,a)=>{const n=el('span',t);cloud.append(n);const y=1-2*(i+.5)/a.length,r=Math.sqrt(1-y*y),q=i*2.4;return{n,x:r*Math.cos(q),y,z:r*Math.sin(q)}});
+let turn=0;(function orbit(){const R=Math.min(cloud.clientWidth*.36,280);for(const p of tags){const x=p.x*Math.cos(turn)-p.z*Math.sin(turn),z=p.x*Math.sin(turn)+p.z*Math.cos(turn);p.n.style.transform=`translate(-50%,-50%) translate(${x*R}px,${p.y*128}px) scale(${.75+(z+1)*.2})`;p.n.style.opacity=.4+(z+1)*.3;p.n.style.color=z>.4?'#f2a900':'#e6ebf0'}if(!calm){turn+=.005;requestAnimationFrame(orbit)}})();
+try{
+const T=THREE,std=c=>new T.MeshStandardMaterial({color:c,flatShading:true,roughness:.4,metalness:.2}),main=std(0x2e1437),ink=std(0xe6ebf0),gold=std(0xf2a900),plum=std(0x8a4f9e),paper=std(0xe6ebf0),wire=new T.MeshBasicMaterial({wireframe:true,transparent:true,opacity:.24}),all=[];
+const mesh=(geo,m,parent,x=0,y=0,z=0)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);parent.add(o);return o},box=(w,h,d)=>new T.BoxGeometry(w,h,d),ball=(r,n=24)=>new T.SphereGeometry(r,n,n*2/3),ring=r=>new T.TorusGeometry(r,.03,8,96);
+function stage(id,dist,build){const cv=$(id),ren=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true}),sc=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,60),g=new T.Group(),sun=new T.DirectionalLight(0xffffff,.7),st={on:false};cam.position.z=dist;sun.position.set(3,4,5);sc.add(g,sun,new T.AmbientLight(0xffffff,.6));st.tick=build(g);st.draw=()=>ren.render(sc,cam);
+const size=()=>{ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.setSize(cv.clientWidth,cv.clientHeight,false);cam.aspect=cv.clientWidth/cv.clientHeight;cam.updateProjectionMatrix();st.draw()};
+let x=null;cv.onpointerdown=e=>{x=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointerup=cv.onpointercancel=()=>x=null;cv.onpointermove=e=>{if(x!==null){g.rotation.y+=(e.clientX-x)/100;x=e.clientX;st.draw()}};
+addEventListener('resize',size);new IntersectionObserver(([e])=>st.on=e.isIntersecting).observe(cv);all.push(st);size()}
+stage('#scene',12,g=>{g.rotation.x=.24;const core=mesh(new T.IcosahedronGeometry(1.2),gold,g),shell=mesh(new T.IcosahedronGeometry(1.9,1),wire,g),r1=mesh(ring(2.4),gold,g),r2=mesh(ring(2.8),plum,g),pages=new T.Group();g.add(pages);
+for(let i=0;i<10;i++){const a=i/10*Math.PI*2,p=mesh(box(.8,1.1,.04),main,pages,Math.cos(a)*3.5,0,Math.sin(a)*3.5);p.rotation.y=-a;for(let j=0;j<4;j++)mesh(box(.56,.04,.02),ink,p,0,.3-j*.2,.03)}
+for(let i=0;i<120;i++){const v=new T.Vector3(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize().multiplyScalar(3+Math.random()*3);mesh(ball(.03,6),plum,g,v.x,v.y,v.z)}
+r1.rotation.x=1.2;r2.rotation.x=1.9;return t=>{core.rotation.x+=.006;core.rotation.y+=.008;shell.rotation.y-=.003;r1.rotation.y+=.008;r2.rotation.y-=.005;pages.rotation.y+=.004;pages.children.forEach((p,i)=>p.position.y=Math.sin(t+i)*.5)}});
+stage('#globe',9,g=>{const s=new T.Group();g.add(s);mesh(ball(2.4),plum,s);mesh(ball(2.44),wire,s);const la=.499,lo=1.347,m=mesh(ball(.16),gold,s,2.52*Math.cos(la)*Math.sin(lo),2.52*Math.sin(la),2.52*Math.cos(la)*Math.cos(lo)),h=mesh(ring(.34),gold,s);h.position.copy(m.position);h.lookAt(m.position.clone().multiplyScalar(2));g.rotation.x=.3;return t=>{s.rotation.y=-lo+Math.sin(t/2)*.6;h.scale.setScalar(1+Math.sin(t*3)*.16)}});
+paint=()=>{const d=isDark();main.color.set(d?0xe6ebf0:0x2e1437);ink.color.set(d?0x2e1437:0xe6ebf0);wire.color.set(d?0xe6ebf0:0x2e1437);all.forEach(x=>x.draw())};paint();
+if(!calm)(function loop(ms=0){all.forEach(x=>{if(x.on){x.tick(ms/1000);x.draw()}});requestAnimationFrame(loop)})();else all.forEach(x=>{x.tick(0);x.draw()});
+}catch(e){$$('canvas').forEach(c=>c.remove())}
+</script></body></html>
