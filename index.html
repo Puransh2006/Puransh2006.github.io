@@ -2,14 +2,14 @@
 <title>Ayush Kumar | Python and AI Projects</title><meta name="description" content="Portfolio of Ayush Kumar, a computer science student in Delhi who built LearnMate AI.">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,650&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--aub:#2e1437;--ice:#e6ebf0;--gold:#f2a900;--bg:var(--ice);--fg:var(--aub);--card:#fbfcfe;--line:#2e143733;--ring:#5b2a6e}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1a0b21;--fg:#e6ebf0;--card:#2e1437;--line:#e6ebf033;--ring:#f2a900}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#1a0b21;--fg:#e6ebf0;--card:#2e1437;--line:#e6ebf033;--ring:#f2a900}
+:root{color-scheme:light;--espresso:#3b2418;--cashmere:#e8dccb;--cornflower:#6495ed;--bg:var(--cashmere);--fg:var(--espresso);--card:#f5eee4;--line:#3b241833;--ring:#543626}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1f120b;--fg:#e8dccb;--card:#3b2418;--line:#e8dccb33;--ring:#6495ed}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1f120b;--fg:#e8dccb;--card:#3b2418;--line:#e8dccb33;--ring:#6495ed}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--fg);font:1.25rem/32px Fraunces,Georgia,serif}
 h1,h2,h3{font-weight:650;margin:0 0 16px}h1{font-size:3.272rem;line-height:56px}h2{font-size:2.022rem;line-height:40px}h3{font-size:1.25rem}
 @media(min-width:800px){h1{font-size:5.295rem;line-height:88px}h2{font-size:3.272rem;line-height:56px}h3{font-size:2.022rem;line-height:40px}}
-small{display:block;font-size:1.25rem;line-height:32px}p{margin:0 0 16px;max-width:60ch}a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-color:var(--gold);text-decoration-thickness:4px}
+small{display:block;font-size:1.25rem;line-height:32px}p{margin:0 0 16px;max-width:60ch}a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-color:var(--cornflower);text-decoration-thickness:4px}
 button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}:focus-visible{outline:4px solid var(--ring);outline-offset:4px}
 nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:var(--bg);border-bottom:1px solid var(--line)}
 .tools{order:1;display:flex;gap:24px;align-items:center}
@@ -17,13 +17,13 @@ nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;a
 main{max-width:1120px;margin:auto;padding:0 24px}section{padding:64px 0;border-bottom:1px solid var(--line)}
 .hero{display:grid;gap:32px;align-items:center}@media(min-width:800px){.hero{grid-template-columns:3fr 2fr;min-height:640px}}
 canvas{width:100%;height:320px;touch-action:pan-y;cursor:grab}
-.btn{display:inline-block;width:240px;height:48px;line-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--gold);color:#2e1437;font-weight:650;text-decoration:none;text-align:left;overflow:hidden;white-space:nowrap;position:relative;transition:width .3s,height .3s,transform .16s}
-.btn.busy{height:8px;color:transparent;background:var(--line)}.btn.busy:after{content:"";position:absolute;inset:0;background:var(--gold);transform-origin:left;animation:fill 1s linear forwards}@keyframes fill{from{transform:scaleX(0)}}
+.btn{display:inline-block;width:240px;height:48px;line-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--cornflower);color:#3b2418;font-weight:650;text-decoration:none;text-align:left;overflow:hidden;white-space:nowrap;position:relative;transition:width .3s,height .3s,transform .16s}
+.btn.busy{height:8px;color:transparent;background:var(--line)}.btn.busy:after{content:"";position:absolute;inset:0;background:var(--cornflower);transform-origin:left;animation:fill 1s linear forwards}@keyframes fill{from{transform:scaleX(0)}}
 .tabs{display:inline-flex;position:relative;margin-bottom:24px}.tabs button,.tabs a{position:relative;z-index:1;height:40px;line-height:40px;padding:0 12px;text-decoration:none;transition:color .2s}.tabs [aria-pressed=true],.tabs [aria-current=true]{color:var(--bg)}
 .pill{position:absolute;top:0;left:0;width:0;height:40px;background:var(--fg);border-radius:20px;transition:.28s}
 nav{flex-wrap:wrap;gap:8px}nav>b a{text-decoration:none}nav .tabs{order:3;width:100%;justify-content:space-between;margin:0;font-size:.983rem}@media(min-width:800px){nav .tabs{order:0;width:auto}}
 .hero h1{font-size:4.162rem;line-height:72px}.hero p{font-size:1.59rem;line-height:40px}#scene{height:400px}@media(min-width:800px){.hero h1{font-size:6.735rem;line-height:112px}#scene{height:560px}}@media(max-width:799px){html{scroll-padding-top:128px}}
-#cloud{position:relative;height:320px;margin-bottom:24px;background:var(--aub);color:#e6ebf0;border-radius:24px 4px;overflow:hidden}#cloud span{position:absolute;left:50%;top:50%;white-space:nowrap;font-weight:650}
+#cloud{position:relative;height:320px;margin-bottom:24px;background:var(--espresso);color:#e8dccb;border-radius:24px 4px;overflow:hidden}#cloud span{position:absolute;left:50%;top:50%;white-space:nowrap;font-weight:650}
 .split{display:grid;gap:24px;align-items:center}@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
 .grid{display:grid;gap:24px}@media(min-width:800px){.grid{grid-template-columns:3fr 2fr}.big{grid-row:span 2}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:4px 24px 4px 4px;padding:24px;transition:transform .32s}
@@ -38,7 +38,7 @@ footer{max-width:1120px;margin:auto;padding:48px 24px}
 h2,#contact,footer,.mid{text-align:center}.mid p,#contact p{margin-inline:auto}#tabs{display:flex;width:max-content;margin-inline:auto}.search{justify-content:center}form{margin-inline:auto;justify-items:center}.btn{text-align:center}
 .two{display:grid;gap:24px;margin-bottom:32px}@media(min-width:800px){.two,.three{grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}}
 .quick{display:flex;gap:24px;margin-top:24px}@media(max-width:799px){.hero{text-align:center}.hero p{margin-inline:auto}.quick{justify-content:center}}
-.window{background:var(--aub);color:#e6ebf0;border-top:8px solid var(--gold);border-radius:24px 4px;padding:24px;margin:24px 0 48px}.three{display:grid;gap:16px}.window a{padding:16px;border:1px solid var(--gold);border-radius:8px;text-decoration:none;overflow-wrap:anywhere;font-size:.983rem}.window a b{display:block;color:var(--gold);font-size:1.59rem;line-height:40px}.window a:hover{background:#5b2a6e}.window a:focus-visible{outline-color:var(--gold)}
+.window{background:var(--espresso);color:#e6ebf0;border-top:8px solid var(--cornflower);border-radius:24px 4px;padding:24px;margin:24px 0 48px}.three{display:grid;gap:16px}.window a{padding:16px;border:1px solid var(--cornflower);border-radius:8px;text-decoration:none;overflow-wrap:anywhere;font-size:.983rem}.window a b{display:block;color:var(--cornflower);font-size:1.59rem;line-height:40px}.window a:hover{background:#5b2a6e}.window a:focus-visible{outline-color:var(--cornflower)}
 form{width:100%}@media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr)}.big{grid-column:1/-1;grid-row:auto}}
 </style></head><body>
 <nav><b><a href="#top">Ayush Kumar</a></b><div class="tools"><button id="sw" role="switch" aria-checked="false" aria-label="Dark theme"><i></i></button></div><div class="tabs" id="links"><span class="pill"></span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
